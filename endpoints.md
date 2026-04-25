@@ -1,7 +1,9 @@
 # /login
 GET   
-params: **URL QUERY**( username | mail, password )
+_params_: **URL QUERY**( username | mail, password )  
+_succes_: **200**
 
 # /register
 POST   
-params: **JSON**( username, mail, password )
+_params_: **JSON**( username, mail, password )  
+_succes_: **200**
